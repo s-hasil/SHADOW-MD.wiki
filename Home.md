@@ -5,4 +5,4 @@
 
 [Home](#home)
 
-[MONGodbB-URL](#mongodb-url)
+[MONGODB-URL](https://github.com/JoyBoySer/SHADOW-MD/wiki/MONGODB%E2%80%90URL)
