@@ -4,3 +4,5 @@
 4. Make IP-Adress To Allow Access From Anywere.
 5. Tap on connection and choose JAVASCRIPT and version 3.6 or later.
 6. Volla!,You got a uri and just replace password and Done.
+
+[Back To Home](https://github.com/JoyBoySer/SHADOW-MD/wiki#home)
