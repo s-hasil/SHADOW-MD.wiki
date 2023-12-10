@@ -1,8 +1,0 @@
-# SHADOW-MD
-
-1: Create an account at MongoDB. <br>
-2: Create cluster. <br>
-3: Put username + password same so you'll not forget it. <br>
-4: Make IP-Adress to allow access from anywhere.<br>
-5: Tap on connection and choose JAVASCRIPT and version 3.6 or later. <br>
-6: Volla!,You got a uri and just replace password and Done. <br>
