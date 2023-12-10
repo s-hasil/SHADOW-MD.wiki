@@ -1,6 +1,6 @@
-#Welcome To Shadow-md Wiki
+# Welcome To Shadow-md Wiki
 
-# Some FAQs Are Listed Below
+## Some FAQs Are Listed Below
 
 
 > 
